@@ -288,11 +288,13 @@ nav a:hover {
 
 .Rooms {
     width: 100%;
-    height: 55rem;
+    height: 100vh;
     background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
         url(image/section.png);
     display: flex;
     align-items: center;
+    background-position: center;
+    background-size: cover;
     justify-content: space-around;
     padding: 0 5rem;
     
@@ -435,4 +437,11 @@ color: #3c3e41;
 .number p{
     font-size: 20px;
     font-weight: 600;
+}
+.testimonials{
+    width: 100%;
+    height: 100vh;
+}
+#test p{
+   width: 500px; 
 }
